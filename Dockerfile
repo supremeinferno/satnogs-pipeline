@@ -1,5 +1,5 @@
 # Build stage: has the Go toolchain, thrown away afterwards.
-FROM golang:1.26 AS build
+FROM golang:1.27 AS build
 WORKDIR /src
 # Dependencies first: this layer is cached until go.mod/go.sum change.
 COPY go.mod go.sum ./
